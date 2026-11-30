@@ -1,0 +1,30 @@
+{
+  "name": "pdam-perumahan",
+  "version": "1.0.0",
+  "description": "Aplikasi pencatatan meteran air perumahan berbasis peran (Warga, RT, Admin) dengan verifikasi foto, tarif progresif dinamis, dan analitik Sankey Cost.",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,green \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node --watch --no-warnings server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node --no-warnings server/index.js",
+    "test": "node --no-warnings --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "multer": "^2.0.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tesseract.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@vitejs/plugin-react": "^4.5.0",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.1.7",
+    "vite": "^6.3.5"
+  }
+}
